@@ -5,7 +5,7 @@ Myself  <span style="font-weight:bold;text-decoration:underline;">Aryan Jagadale
 </p>
     
 - 🏢 Software Engineer at [SolarSquare](https://solarsquare.in/)  
-- 🛠️ TypeScript, React, NextJs → Now learning Go 🐹
+- 🛠️ TypeScript, React, NextJs ,Go 🐹
 - 👉 Learning in public at [aaryan-jagadale.netlify.app](https://aaryan-jagadale-portfolio.netlify.app/)
 
 
