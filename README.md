@@ -4,9 +4,9 @@ Hi there 👋, Nice to meet you..!!
 Myself  <span style="font-weight:bold;text-decoration:underline;">Aryan Jagadale</span>
 </p>
     
-- 🏢 Software Engineer at [SolarSquare](https://solarsquare.in/)  
+- 🏢 Software Engineer
 - 🛠️ TypeScript, React, NextJs ,Go 🐹
-- 👉 Learning in public at [aaryan-jagadale.netlify.app](https://aaryan-jagadale-portfolio.netlify.app/)
+- 👉 Learning in public at [aryanjagadale.netlify.app](https://aryanjagadale.netlify.app/)
 
 
 <hr>
